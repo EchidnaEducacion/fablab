@@ -1,12 +1,13 @@
-# Keyrings and Pins
+# Llaveros y pins
 
-| [Keyring 1](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_keyring.stl) | [Keyring 2](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_keyring2.stl) | [Pin](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_pin.stl) |
-| ----- | ---- | ---- |
-| ![Keyring 1](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_keyring.jpg) | ![Keyring 2](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_keyring2.jpg) | ![Pin](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Keyrings%20and%20pins/Echidna_pin.jpg) |
+| [Llavero 1](stl/Echidna_keyring.stl) | [Llavero 2](stl/Echidna_keyring2.stl) | [Pin](stl/Echidna_pin.stl) |
+| --- | --- | --- |
+| <img src="img/Echidna_keyring.jpg" height="150"/> | <img src="img/Echidna_keyring2.jpg" height="150"/> | <img src="img/Echidna_pin.jpg" height="150"/> |
 
-## Note
-The pin can be used as a pin or as a fridge magnet. There is a hollow space on the backs side to insert a 2.5 diameter neodymium magnet.
+## Nota
 
-## License
-CC - BY - SA
-Jorge Lobo @lobo_tic
+El pin puede usarse como pin o como imán de nevera. Tiene un hueco en la parte trasera para un imán de neodimio de 2,5 mm de diámetro.
+
+## Autoría y licencia
+
+Jorge Lobo ([@lobo_tic](https://twitter.com/lobo_tic)). Licencia CC BY-SA.

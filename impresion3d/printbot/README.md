@@ -1,18 +1,23 @@
-# Printbot UNO
+# PrintBot UNO
 
-| Printbot Preview 1| Printbot Preview 2|
-| ----- | ---- |
-| ![Preview1](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/printbot_view2.jpg) | ![Preview2](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/printbot_view1.jpg) |
+Printbot basado en Arduino UNO, diseñado para encajar bajo EchidnaShield.
 
-## Parts
-| Printbot base | Printbot chassis | Wheel |
-| ----- | ---- | ---- |
-|[Printbot base ](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/arduinobase.stl) | [Printbot Chassis](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/chassis.stl) | [Printbot Wheel](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/wheel.stl) |
-|![Printbot base ](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/arduinobase.jpg) | ![Printbot Chassis](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/chassis.jpg) |   |
+An Arduino UNO based printbot, designed to fit under EchidnaShield.
 
-## Vídeo
-To Do
+| Vista 1 | Vista 2 |
+| --- | --- |
+| <img src="img/printbot_view2.jpg" height="200"/> | <img src="img/printbot_view1.jpg" height="200"/> |
 
-## License
-CC - BY - SA
-Jorge Lobo @lobo_tic
+## Piezas
+
+| Pieza | Vista | Archivo | Fuente |
+| --- | --- | --- | --- |
+| Base | <img src="img/arduinobase.jpg" height="100"/> | [arduinobase.stl](stl/arduinobase.stl) | [base.scad](fuentes/base.scad) |
+| Chasis | <img src="img/chassis.jpg" height="100"/> | [chassis.stl](stl/chassis.stl) | [chassis.scad](fuentes/chassis.scad) |
+| Rueda | | [wheel.stl](stl/wheel.stl) | |
+
+[printbot_view.stl](stl/printbot_view.stl) es el conjunto montado, solo para visualizarlo.
+
+## Autoría y licencia
+
+Jorge Lobo ([@lobo_tic](https://twitter.com/lobo_tic)). Licencia CC BY-SA.

@@ -1,21 +1,31 @@
 # PrintBoat
-| PrintBoat Preview 1| PrintBoat Preview 2|
-| ----- | ---- |
-| ![Preview1](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/printboat1.jpg) | ![Preview2](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/printboat2.jpg) |
 
-## Parts
-| PrintBoat Arm | PrintBoat Base |
-| ----- | ---- |
-|[PrintBoat Arm (6 arm horn) ](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/Servo-wheel-6-arm-horn.stl) | [PrintBoat Base](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/printboat_base.stl) |
-| [PrintBoat Arm (4 arm horn) ](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/Servo-wheel-4-arm-horn.stl) |  |
-| ![Preview1](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/printboat_arm.jpg) | ![Preview2](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/printboat_base.jpg) |
+Convierte el [PrintBot UNO](../printbot/) en un barco.
+
+Turn the PrintBot UNO into a boat.
+
+| Vista 1 | Vista 2 |
+| --- | --- |
+| <img src="img/printboat1.jpg" height="200"/> | <img src="img/printboat2.jpg" height="200"/> |
+
+## Piezas
+
+| Pieza | Vista | Archivo |
+| --- | --- | --- |
+| Brazo/pala (horn de servo de 6 brazos) | <img src="img/printboat_arm.jpg" height="100"/> | [Servo-wheel-6-arm-horn.stl](stl/Servo-wheel-6-arm-horn.stl) |
+| Brazo/pala (horn de servo de 4 brazos) | | [Servo-wheel-4-arm-horn.stl](stl/Servo-wheel-4-arm-horn.stl) |
+| Base | <img src="img/printboat_base.jpg" height="100"/> | [PB_base.stl](stl/PB_base.stl) |
+
+Además necesitas la **base** y el **chasis** del [PrintBot UNO](../printbot/).
+
+[printboat_view.stl](stl/printboat_view.stl) es el conjunto montado, solo para visualizarlo.
+
+> **Pendiente de revisar:** `Servo-wheel-*-arm-horn_correccion.stl` son versiones posteriores de los brazos, subidas en el commit "stl correction" con menos caras. Hay que confirmar cuál es la buena y eliminar la otra.
 
 ## Vídeo
-[![Vídeo](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/PrintBoat/video.png)](https://www.youtube.com/watch?v=2aCceHheNhY)
 
-## Note
-You will need Printbot Chassis and Printbot base from [Printboat repository](https://github.com/EchidnaEducacion/Recursos/blob/master/Dise%C3%B1os3D/Printbot/)
+[<img src="img/video.png" height="200"/>](https://www.youtube.com/watch?v=2aCceHheNhY)
 
-## License
-CC - BY - SA
-Jorge Lobo @lobo_tic
+## Autoría y licencia
+
+Jorge Lobo ([@lobo_tic](https://twitter.com/lobo_tic)). Licencia CC BY-SA.
