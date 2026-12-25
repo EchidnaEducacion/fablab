@@ -21,6 +21,10 @@ Deriva de la base EchidnaBlack: la bandeja es la original y debajo lleva un zóc
 
 Autor: Javier Álvarez (@fjavierAJ), a partir de la base EchidnaBlack.
 
+## Modelo de referencia
+
+[EchidnaBlack_3D.stl](stl/EchidnaBlack_3D.stl) es un modelo 3D de la placa EchidnaBlack que sirve para diseñar y comprobar ajustes. No se imprime.
+
 ## Licencia
 
 [CC BY-SA 4.0](../../LICENSE)
