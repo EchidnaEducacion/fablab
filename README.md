@@ -6,7 +6,7 @@ Diseños de fabricación digital del proyecto [Echidna](https://echidna.es): pie
 
 | | Proyecto | Descripción |
 | --- | --- | --- |
-| <img src="impresion3d/carcasas/img/carcasa.png" height="80"/> | [Carcasas](impresion3d/carcasas/) | Bases y tapas de protección para EchidnaBlack y EchidnaShield. |
+| <img src="impresion3d/carcasas/img/Base_EchidnaBlack.png" height="80"/> | [Carcasas](impresion3d/carcasas/) | Bases y tapas de protección para EchidnaBlack y EchidnaShield. |
 | <img src="impresion3d/printbot/img/printbot_view2.jpg" height="80"/> | [PrintBot UNO](impresion3d/printbot/) | Printbot basado en Arduino UNO, diseñado para usarse con EchidnaShield. |
 | <img src="impresion3d/printboat/img/printboat1.jpg" height="80"/> | [PrintBoat](impresion3d/printboat/) | Convierte el PrintBot UNO en un barco. |
 | <img src="impresion3d/torreta/img/Torreta.png" height="80"/> | [Torreta láser](impresion3d/torreta/) | Complementos para montar un láser en la *pan tilt head* de eltitomanolo. |
